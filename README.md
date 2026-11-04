@@ -1,2 +1,2 @@
-# simperasumsel
-SIMPERA SUMSEL
+# si-amperasumsel
+SI-AMPERA SUMSEL
